@@ -1,0 +1,17 @@
+# Kullanıcının kişisel favorileri (program kendisi oluşturur)
+favorites.csv
+
+# Büyük ham veri seti (Kaggle'dan indirilir)
+dataset.csv
+
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+
+# Sanal ortam
+.venv/
+venv/
+
+# macOS ve editör dosyaları
+.DS_Store
+.vscode/
