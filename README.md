@@ -30,7 +30,7 @@ Every song in the dataset has two Spotify audio features between 0 and 1:
 Requires **Python 3.10+** with Tkinter (included in the standard installer from python.org).
 
 ```bash
-git clone https://github.com/<your-username>/music-tracker.git
+git clone https://github.com/AsyaAcaar/music-tracker.git
 cd music-tracker
 python3 -m pip install -r requirements.txt
 python3 main.py
