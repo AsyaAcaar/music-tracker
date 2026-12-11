@@ -70,7 +70,7 @@ def create_tab(parent):
     ttk.Label(buttons, text="Tip: double-click a song to add it to favorites",
               style="Muted.TLabel").pack(side="right")
 
-    do_search()  # Başlangıçta bütün şarkıları göster
+    do_search()  # Başlangıçta bütün şarkıları göster.
     return frame
 
 
